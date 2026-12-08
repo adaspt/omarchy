@@ -20,6 +20,16 @@ alias ta='tmux new -A -s'  # attach to the named session, or create it
 alias grep='grep --color=auto'
 alias diff='diff --color=auto'
 
+# yazi, staying in the folder it was in on quitting. builtin cd, not Omarchy's zoxide cd
+y() {
+    local tmp cwd
+    tmp=$(mktemp -t "yazi-cwd.XXXXXX")
+    command yazi "$@" --cwd-file="$tmp"
+    IFS= read -r -d '' cwd <"$tmp"
+    [[ -n $cwd && $cwd != "$PWD" && -d $cwd ]] && builtin cd -- "$cwd"
+    rm -f -- "$tmp"
+}
+
 # dotnet global tools, such as dotnet ef, which dev.sh installs
 [[ -d $HOME/.dotnet/tools ]] && export PATH="$PATH:$HOME/.dotnet/tools"
 # dotnet watch waits up to 1 s, not its default, for the old process to exit on a restart

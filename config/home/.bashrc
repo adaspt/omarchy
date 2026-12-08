@@ -1,0 +1,26 @@
+# Omarchy environment (OMARCHY_PATH + PATH), needed even for non-interactive shells
+[[ -r /usr/share/omarchy/default/bash/env-bootstrap ]] && source /usr/share/omarchy/default/bash/env-bootstrap
+
+# If not running interactively, don't do anything else (leave this above the rc source)
+[[ $- != *i* ]] && return
+
+# All the default Omarchy aliases and functions
+# (don't mess with these directly, just overwrite them here!)
+source "$OMARCHY_PATH/default/bash/rc"
+
+# Mine, from config/home/.bashrc in ~/Projects/personal/omarchy (linked by 3-config.sh)
+
+# nano, as Omarchy's editor falls back to vi over SSH. After the rc above, which only
+# sets EDITOR when the session hasn't already
+export EDITOR=nano
+export SUDO_EDITOR=nano
+
+alias cls='clear'
+alias ta='tmux new -A -s'  # attach to the named session, or create it
+alias grep='grep --color=auto'
+alias diff='diff --color=auto'
+
+# dotnet global tools, such as dotnet ef, which dev.sh installs
+[[ -d $HOME/.dotnet/tools ]] && export PATH="$PATH:$HOME/.dotnet/tools"
+# dotnet watch waits up to 1 s, not its default, for the old process to exit on a restart
+export DOTNET_WATCH_PROCESS_CLEANUP_TIMEOUT_MS=1000

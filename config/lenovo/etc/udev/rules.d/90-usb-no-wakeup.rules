@@ -1,0 +1,3 @@
+# ThinkPad P14s Gen 4: the main USB controller (XHCI in /proc/acpi/wakeup) kept waking it from
+# suspend, so it can't. The Thunderbolt one, 0000:00:0d.0, still can. Installed by 1-lenovo.sh
+ACTION=="add", SUBSYSTEM=="pci", KERNEL=="0000:00:14.0", ATTR{power/wakeup}="disabled"

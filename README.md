@@ -50,8 +50,6 @@ script again.
 - Undo an update: `omarchy update` takes a snapshot first, and the boot menu can start from one
 - Preinstalled apps back: `omarchy install preinstalls`
 
-## Not covered
+## Still to do
 
-- Steam and GeForce NOW: Omarchy installs them with `omarchy install gaming steam` and
-  `omarchy install gaming geforce-now`
-- The VPN config and the wallpapers in OneDrive's `Backup/` aren't restored yet
+Restore the VPN config and the wallpapers from OneDrive's `Backup/`.

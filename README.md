@@ -26,8 +26,11 @@ run again, and its header comment lists everything it changes.
    Microsoft fonts from its `Backup/` folder. Asks for the secrets archive's passphrase.
 5. Restart, or just log out and back in if the kernel wasn't updated.
 
-Optional, any time after step 3: `./dev.sh`, for .NET 10, `dotnet ef`, Azure CLI and Azure Functions
-Core Tools.
+Optional, any time after step 3:
+
+- `./dev.sh`, for .NET 10, `dotnet ef`, Azure CLI and Azure Functions Core Tools.
+- `./ssh-server.sh`, to log in to this machine over SSH with my GitHub account's keys. Passwords are
+  turned off. `omarchy remove security sshd` turns it off again.
 
 ## Changing config
 

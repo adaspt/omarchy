@@ -34,8 +34,8 @@ The repo isn't on GitHub yet, so copy it to a new machine yourself, such as from
 | `4-onedrive.sh` | OneDrive client and service; SSH keys and config, the SSH agent and Microsoft fonts from `Backup/` |
 | `dev.sh` | .NET 10 SDK and ASP.NET, Azure CLI, Azure Functions Core Tools, `dotnet ef` |
 
-Files in `config/home` are linked, so editing `~/.bashrc`, `~/.gitconfig`, `~/.agents/AGENTS.md` or
-the Hyprland files in `~/.config/hypr` edits the repo. To add one, put it in `config/home` at the same
+Files in `config/home` are linked, so editing `~/.bashrc`, `~/.gitconfig`, `~/.agents/AGENTS.md`,
+`~/.config/starship.toml` (the prompt) or the Hyprland files in `~/.config/hypr` edits the repo. To add one, put it in `config/home` at the same
 path and run `./3-config.sh`. A file already there is kept as `NAME.bak.TIMESTAMP`.
 
 Claude Code's settings and OneDrive's config are copied, not linked: edit the repo's copy, then run

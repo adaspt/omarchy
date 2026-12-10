@@ -34,3 +34,9 @@ y() {
 [[ -d $HOME/.dotnet/tools ]] && export PATH="$PATH:$HOME/.dotnet/tools"
 # dotnet watch waits up to 1 s, not its default, for the old process to exit on a restart
 export DOTNET_WATCH_PROCESS_CLEANUP_TIMEOUT_MS=1000
+
+# dotnetup: begin
+if [ -x '/home/adas/.dotnetup/dotnetup' ]; then
+    eval "$('/home/adas/.dotnetup/dotnetup' env script --shell bash --dotnet --dotnetup)"
+fi
+# dotnetup: end

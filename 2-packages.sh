@@ -2,7 +2,7 @@
 # Apps on Omarchy, any machine. Run it after 1-lenovo.sh on the ThinkPad, first on other machines. Safe to run again any time.
 #   - Omarchy's preinstalled apps removed, as Remove > Preinstalls in its menu does
 #   - the whole system updated
-#   - age, yazi, qBittorrent, nano, VS Code, Codex CLI and T3 Code installed
+#   - age, yazi, qBittorrent, nano, VS Code, Claude Code, Codex CLI and T3 Code installed
 set -euo pipefail
 
 restart=0
@@ -42,6 +42,11 @@ omarchy pkg add age yazi qbittorrent nano
 if ! omarchy pkg present visual-studio-code-bin; then
     echo "==> Installing VS Code"
     omarchy install editor vscode
+fi
+
+if ! omarchy install ai cli --check claude; then
+    echo "==> Installing Claude Code"
+    omarchy install ai cli claude
 fi
 
 if ! omarchy install ai cli --check codex; then

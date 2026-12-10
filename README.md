@@ -18,7 +18,7 @@ run again, and its header comment lists everything it changes.
    without it the laptop sometimes restarts by itself. Also turns off the defective NVIDIA GPU, stops
    USB waking it from suspend and names it `adas-lenovo`.
 2. `./2-packages.sh`: removes Omarchy's preinstalled apps after asking, updates the system, and
-   installs age, yazi, qBittorrent, nano, VS Code, Codex CLI and T3 Code.
+   installs age, yazi, qBittorrent, nano, VS Code, Claude Code, Codex CLI and T3 Code.
 3. `./3-config.sh`: links `config/home` into `~`, merges in my Claude Code settings, and sets the
    power profile, keyboard layouts (US and Lithuanian, SUPER+I switches), idle timings, bar clock and
    UK formats.

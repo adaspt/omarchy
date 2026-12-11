@@ -7,8 +7,9 @@
 #         Omarchy's other settings, such as its aliases, still apply
 #       .nanorc: syntax highlighting in nano, which .gitconfig makes git's editor
 #       .bashrc: Omarchy's, with my editor, aliases and dotnet settings after its defaults
-#       .config/starship.toml: Omarchy's prompt, plus ahead/behind arrows for git. Omarchy only
-#         copies its version in on install. Back to it: omarchy refresh config starship.toml
+#       .config/starship.toml: Omarchy's prompt, plus ahead/behind arrows for git and the
+#         hostname over SSH. Omarchy only copies its version in on install. Back to it:
+#         omarchy refresh config starship.toml
 #       .agents/AGENTS.md: instructions for every coding agent. Omarchy links it into each one,
 #         as ~/.claude/CLAUDE.md, ~/.codex/AGENTS.md and so on
 #       .config/hypr: Hyprland overrides, only the files there. Omarchy keeps its own files in

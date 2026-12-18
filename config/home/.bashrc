@@ -40,3 +40,6 @@ if [ -x '/home/adas/.dotnetup/dotnetup' ]; then
     eval "$('/home/adas/.dotnetup/dotnetup' env script --shell bash --dotnet --dotnetup)"
 fi
 # dotnetup: end
+
+# az login in the LinasAgro Chrome profile
+alias lalogin="BROWSER=\"google-chrome-stable --profile-directory='Profile 1'\" az login --tenant efb650c5-adad-4fdc-af31-7390b6f8619c --subscription 6b1947cc-b120-43b3-a816-ff7c0293630d"

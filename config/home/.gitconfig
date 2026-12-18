@@ -43,3 +43,4 @@
 [alias]
 	incoming = "!f() { git log --oneline --abbrev-commit \"HEAD..${1:-FETCH_HEAD}\"; }; f"
 	outgoing = log @{u}..HEAD --oneline
+	gone = "!git branch -vv | awk '/: gone]/{print $1}'"
